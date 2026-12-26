@@ -2,7 +2,7 @@
 
 **A Supabase Edge Function that turns a user's profile into a safe one-day activity plan with Gemini, and falls back to a ready-made plan whenever the AI should not or cannot be used.**
 
-This is my part of **FITNET**, a social and gamified wellness app built with Flutter and Supabase as a three-person graduation project (TM471, Arab Open University, 2026). The full app belongs to the team and is kept in a private repository.
+This is the AI step from **FITNET**, my implementation for a graduation project (TM471, Arab Open University, 2026). The project was a social and gamified wellness app built by a team of three with Flutter and Supabase. My modules were user management, personalisation, and the points and levels rule. The full app is kept in a private repository.
 
 ## How it works
 ```
