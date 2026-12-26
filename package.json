@@ -1,0 +1,11 @@
+{
+    "name": "fitnet-ai-personalisation",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "test": "node --experimental-strip-types --test generate-programme/logic_test.mjs generate-programme/personas_test.mjs"
+    },
+    "engines": {
+        "node": ">=22.6"
+    }
+}
